@@ -1,0 +1,61 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transparency Dashboard — open-source impact tracking for Bitcoin communities">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1206"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb454"/>
+      <stop offset="1" stop-color="#f7931a"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+
+  <!-- KPI tiles motif -->
+  <g transform="translate(830,70)" opacity="0.85">
+    <g>
+      <rect x="0" y="0" width="150" height="86" rx="12" fill="#161b22" stroke="#2b2416" stroke-width="1"/>
+      <rect x="14" y="16" width="52" height="8" rx="4" fill="#6e7681"/>
+      <text x="14" y="60" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="url(#orange)">600</text>
+      <circle cx="128" cy="26" r="11" fill="#2a2010"/>
+    </g>
+    <g transform="translate(170,0)">
+      <rect x="0" y="0" width="150" height="86" rx="12" fill="#161b22" stroke="#2b2416" stroke-width="1"/>
+      <rect x="14" y="16" width="66" height="8" rx="4" fill="#6e7681"/>
+      <text x="14" y="60" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="#e6edf3">4.2M</text>
+      <circle cx="128" cy="26" r="11" fill="#2a2010"/>
+    </g>
+    <g transform="translate(0,104)">
+      <rect x="0" y="0" width="150" height="86" rx="12" fill="#161b22" stroke="#2b2416" stroke-width="1"/>
+      <rect x="14" y="16" width="44" height="8" rx="4" fill="#6e7681"/>
+      <text x="14" y="60" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="#e6edf3">300</text>
+      <circle cx="128" cy="26" r="11" fill="#2a2010"/>
+    </g>
+    <g transform="translate(170,104)">
+      <rect x="0" y="0" width="150" height="86" rx="12" fill="#161b22" stroke="#2b2416" stroke-width="1"/>
+      <rect x="14" y="16" width="58" height="8" rx="4" fill="#6e7681"/>
+      <text x="14" y="60" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="url(#orange)">15</text>
+      <circle cx="128" cy="26" r="11" fill="#2a2010"/>
+    </g>
+  </g>
+
+  <!-- Bitcoin mark -->
+  <g transform="translate(84,116)" filter="url(#soft)">
+    <circle cx="54" cy="54" r="54" fill="url(#orange)"/>
+    <text x="54" y="82" font-family="Arial, sans-serif" font-size="76" font-weight="700" fill="#0d1117" text-anchor="middle">₿</text>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="'Space Grotesk', ui-sans-serif, system-ui, sans-serif">
+    <text x="232" y="150" font-size="30" font-weight="500" fill="#8b949e">The</text>
+    <text x="310" y="150" font-size="30" font-weight="700" fill="#f7931a">Transparency Dashboard</text>
+    <text x="232" y="202" font-size="46" font-weight="700" fill="#e6edf3">Show your impact,</text>
+    <text x="232" y="252" font-size="46" font-weight="700" fill="#e6edf3">openly.</text>
+    <text x="234" y="292" font-size="18" fill="#6e7681">Open-source · self-serve · built by Bitcoin communities, for Bitcoin communities</text>
+  </g>
+</svg>

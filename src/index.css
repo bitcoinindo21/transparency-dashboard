@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 220 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    --primary: 32 95% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 95%;
+    --secondary-foreground: 220 20% 10%;
+
+    --muted: 220 15% 92%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 32 95% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 32 95% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 20% 25%;
+    --sidebar-primary: 32 95% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 95%;
+    --sidebar-accent-foreground: 220 20% 10%;
+    --sidebar-border: 220 15% 90%;
+    --sidebar-ring: 32 95% 50%;
+
+    /* Custom tokens */
+    --bitcoin-orange: 32 95% 50%;
+    --bitcoin-orange-glow: 32 100% 60%;
+    --mfb-purple: 270 70% 55%;
+    --mfb-purple-glow: 270 80% 65%;
+    --report-blue: 230 99% 60%;
+    --report-blue-glow: 230 100% 70%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --target-green: 142 76% 40%;
+    --target-green-foreground: 0 0% 100%;
+    --map-land: 220 15% 92%;
+    --map-marker: 32 95% 50%;
+    --map-marker-mfb: 270 70% 55%;
+    --gradient-bitcoin: linear-gradient(135deg, hsl(32 95% 50%) 0%, hsl(45 100% 55%) 100%);
+    --gradient-mfb: linear-gradient(135deg, hsl(270 70% 55%) 0%, hsl(280 80% 65%) 100%);
+    --gradient-report: linear-gradient(135deg, hsl(230 99% 60%) 0%, hsl(240 100% 70%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(220 20% 10%) 0%, hsl(220 20% 5%) 100%);
+  }
+
+  .dark {
+    --background: 220 20% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 32 95% 50%;
+    --primary-foreground: 220 20% 7%;
+
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 32 95% 50%;
+    --accent-foreground: 220 20% 7%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 32 95% 50%;
+
+    --sidebar-background: 220 20% 5%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: 32 95% 50%;
+    --sidebar-primary-foreground: 220 20% 7%;
+    --sidebar-accent: 220 15% 12%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 220 15% 15%;
+    --sidebar-ring: 32 95% 50%;
+
+    /* Custom tokens dark */
+    --map-land: 220 15% 20%;
+    --map-marker: 32 95% 50%;
+    --map-marker-mfb: 270 70% 55%;
+    --report-blue: 230 99% 60%;
+    --report-blue-glow: 230 100% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .glow-orange {
+    box-shadow: 0 0 20px hsl(var(--bitcoin-orange) / 0.3),
+                0 0 40px hsl(var(--bitcoin-orange) / 0.1);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px hsl(var(--mfb-purple) / 0.3),
+                0 0 40px hsl(var(--mfb-purple) / 0.1);
+  }
+
+  .text-gradient-bitcoin {
+    background: var(--gradient-bitcoin);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-mfb {
+    background: var(--gradient-mfb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .card-glow {
+    box-shadow: 0 4px 24px -4px hsl(var(--bitcoin-orange) / 0.15),
+                0 0 0 1px hsl(var(--border));
+  }
+
+  .card-glow-purple {
+    box-shadow: 0 4px 24px -4px hsl(var(--mfb-purple) / 0.15),
+                0 0 0 1px hsl(var(--border));
+  }
+
+  .card-glow-blue {
+    box-shadow: 0 4px 24px -4px hsl(var(--report-blue) / 0.15),
+                0 0 0 1px hsl(var(--border));
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 20px hsl(var(--report-blue) / 0.3),
+                0 0 40px hsl(var(--report-blue) / 0.1);
+  }
+
+  .stat-value {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Latest report pulse indicator */
+@keyframes pulse-green {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.15);
+  }
+}
+
+.animate-pulse-green {
+  animation: pulse-green 2s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+
+/* Animation for marker pulse */
+@keyframes marker-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.6);
+    opacity: 0.2;
+  }
+}
+
+.animate-marker-pulse {
+  animation: marker-pulse 2s ease-in-out infinite;
+}

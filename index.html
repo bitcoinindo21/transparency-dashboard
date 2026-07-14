@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- These %VITE_…% values are filled in at build time from your environment
+         variables (or the defaults). See .env.example and src/config.ts. -->
+    <title>%VITE_COMMUNITY_NAME% — Transparency Dashboard</title>
+    <meta
+      name="description"
+      content="An open transparency dashboard tracking our education, merchant adoption, and community impact."
+    />
+    <meta name="author" content="%VITE_COMMUNITY_NAME%" />
+
+    <meta property="og:title" content="%VITE_COMMUNITY_NAME% — Transparency Dashboard" />
+    <meta
+      property="og:description"
+      content="An open transparency dashboard tracking our education, merchant adoption, and community impact."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <link rel="icon" href="/favicon.webp" type="image/webp" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
